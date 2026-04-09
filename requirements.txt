@@ -1,0 +1,5 @@
+tensorflow>=2.13
+tensorflow-datasets>=4.9
+pillow>=10.0
+numpy>=1.23
+
